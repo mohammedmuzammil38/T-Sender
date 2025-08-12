@@ -1,13 +1,14 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  distDir: "out",
-  output: "export",
+  // Remove static export config for Vercel compatibility
+  // distDir: "out",
+  // output: "export",
   images: {
-      unoptimized: true,
+    unoptimized: true,
   },
-  basePath: "",
-  assetPrefix: "./",
-  trailingSlash: true,
+  // basePath: "",
+  // assetPrefix: "./",
+  // trailingSlash: true,
 }
 
 module.exports = nextConfig
